@@ -1,0 +1,99 @@
+/* Changes the layout for larger screens */
+@media only screen and (min-width: 65rem) {
+
+    /******************************** BODY ********************************/
+
+    /* Creates the desktop layout with a sidebar */
+    body {
+        display: grid;
+        /* Uses a grid for the page layout */
+        grid-template-columns: 200px auto;
+        /* Makes a 200px sidebar and a content area */
+    }
+
+
+    /******************************** HEADER ********************************/
+
+    /* Places the header beside the sidebar */
+    header {
+        grid-column: 2;
+        /* Places the header in the main content column */
+        grid-template-columns: auto 1fr;
+        /* Keeps the logo and the word Resume side by side */
+    }
+
+
+    /******************************** NAVIGATION ********************************/
+
+    /* Places the navigation in the left column */
+    nav {
+        grid-column: 1;
+        /* Places navigation in the sidebar column */
+        grid-row: 1 / span 2;
+        /* Extends navigation beside the page content */
+        position: static;
+        /* Turns off sticky navigation on desktop */
+        top: auto;
+        /* Removes the mobile top positioning */
+    }
+
+
+    /* Makes the navigation vertical and fixed */
+    nav ul {
+        flex-direction: column;
+        /* Stacks the navigation links vertically */
+        position: fixed;
+        /* Keeps the navigation visible while scrolling */
+        height: 100vh;
+        /* Makes navigation fill the screen height */
+        width: 200px;
+        /* Matches the sidebar width */
+        justify-content: center;
+        /* Centers the navigation links vertically */
+    }
+
+
+    /* Makes each navigation link fill its row */
+    nav a {
+        width: 100%;
+        /* Fills the sidebar width */
+        font-size: 1rem;
+        /* Makes the desktop navigation text larger */
+        justify-content: flex-end;
+        /* Aligns the text to the right */
+    }
+
+
+
+    /******************************** MAIN STUFF ********************************/
+
+    /* Places the resume content beside the navigation */
+    main {
+        grid-column: 2;
+        /* Uses the main content column */
+    }
+
+    /* Displays three technology cards per row */
+    .technology-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        /* Creates three equal columns */
+    }
+
+    /* Displays two project cards per row so they fill the page */
+    .clients-grid {
+        grid-template-columns: 1fr 1fr;
+        /* Creates two equal columns */
+    }
+
+
+    /******************************** FOOTER ********************************/
+
+    /* Places the footer below the main content */
+    footer {
+        grid-column: 2;
+        /* Keeps the footer beside the sidebar */
+    }
+
+}
+
+/* Ends the large-screen media query */

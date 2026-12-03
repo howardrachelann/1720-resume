@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- Sets the page language to English -->
+
+<head>
+    <!-- Allows the page to display text and symbols correctly -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the website fit different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the title shown on the browser tab -->
+    <title>Rachel Howard Resume | DWDD1720</title>
+
+
+
+    <!-- STYLESHEETS -->
+
+    <!-- Makes the website look consistent across browsers -->
+    <link rel="stylesheet" href="styles/normalize.css">
+
+    <!-- Loads the styles for small screens -->
+    <link rel="stylesheet" href="styles/small.css">
+
+    <!-- Loads the styles for medium-sized screens -->
+    <link rel="stylesheet" href="styles/medium.css">
+
+    <!-- Loads the styles for larger screens -->
+    <link rel="stylesheet" href="styles/larger.css">
+
+
+
+    <!-- GOOGLE FONT -->
+
+    <!-- Connects the page to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <!-- Connects to the server that stores the font -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Loads the Fira Sans font onto the page -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+
+
+
+    <!-- OPEN GRAPH TAGS -->
+
+    <!-- Sets the language for shared links -->
+    <meta property="og:locale" content="en" />
+
+    <!-- Sets the website address when shared -->
+    <meta property="og:url" content="https://howardrachelann.github.io/1720-resume/" />
+
+    <!-- Identifies the page as a website -->
+    <meta property="og:type" content="website" />
+
+    <!-- Sets the title shown when shared -->
+    <meta property="og:title" content="Rachel Howard Resume | DWDD1720" />
+
+    <!-- Describes the website when shared -->
+    <meta property="og:description"
+        content="Personal resume and portfolio for Rachel Howard, featuring web design projects, education, skills, and career goals." />
+
+    <!-- Sets the preview image when shared -->
+    <meta property="og:image" content="https://howardrachelann.github.io/1720-resume/images/opengraph.jpg" />
+
+    <!-- Sets the website logo -->
+    <meta property="og:logo" content="https://howardrachelann.github.io/1720-resume/images/logo.png" />
+
+
+
+
+
+    <!--FAV ICON LINKS--> <!-- Connects the favicon images used in the browser tab and on devices -->
+
+    <!-- Loads the PNG favicon for browser tabs -->
+    <link rel="icon" type="image/png" href="/1720-resume/favicon-96x96.png" sizes="96x96" />
+
+    <!-- Loads the SVG favicon for supported browsers -->
+    <link rel="icon" type="image/svg+xml" href="/1720-resume/favicon.svg" />
+
+    <!-- Loads the ICO favicon for browser compatibility -->
+    <link rel="shortcut icon" href="/1720-resume/favicon.ico" />
+
+    <!-- Loads the icon for Apple home screens -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/1720-resume/apple-touch-icon.png" />
+
+    <!-- Sets the website name for Apple home screens -->
+    <meta name="apple-mobile-web-app-title" content="Rachel Howard Resume" />
+
+    <!-- Connects the website to its favicon settings -->
+    <link rel="manifest" href="/1720-resume/site.webmanifest" />
+
+
+
+    <!--SCRIPTS--> <!-- Connects the JavaScript files that make parts of the page work -->
+
+    <!-- Highlights the navigation link for the section currently in view -->
+    <script src="scripts/navigation.js" defer></script>
+
+    <!-- Automatically updates the year in the footer -->
+    <script src="scripts/year.js" defer></script>
+
+
+
+
+</head> <!-- Ends the section that holds the page settings and linked files -->
+
+<body> <!-- Starts everything that will actually show on the webpage -->
+    <header>
+
+        <!-- Shows the Resume logo at the top of the page -->
+        <img src="images/logo.png" alt="" width="50" height="48">
+
+        <!-- Shows the word Resume next to the logo -->
+        <span class="site-name">Resume</span>
+
+
+    </header>
+
+
+
+
+    <!-- Starts the navigation menu -->
+
+    <nav id="navbar">
+        <ul> <!-- Starts the list of navigation links -->
+
+            <!-- Links to the About Me section -->
+            <li class="active"> <!-- Highlights About Me when the page first loads -->
+                <a href="#about">
+                    <!-- Displays the About Me icon -->
+                    <img src="images/icon-about.svg" alt="" width="30" height="30">
+                    <!-- Displays the About Me text -->
+                    <span>About Me</span>
+                </a>
+            </li>
+
+            <!-- Links to the Education section -->
+            <li>
+                <a href="#education">
+                    <!-- Displays the Education icon -->
+                    <img src="images/icon-education.svg" alt="" width="30" height="30">
+                    <!-- Displays the Education text -->
+                    <span>Education</span>
+                </a>
+            </li>
+
+            <!-- Links to the Work Experience section -->
+            <li>
+                <a href="#work">
+                    <!-- Displays the Work Experience icon -->
+                    <img src="images/icon-work.svg" alt="" width="30" height="30">
+                    <!-- Displays the Work Experience text -->
+                    <span>Work Experience</span>
+                </a>
+            </li>
+
+            <!-- Links to the Technology Stack section -->
+            <li>
+                <a href="#technology">
+                    <!-- Displays the Technology Stack icon -->
+                    <img src="images/icon-technology.svg" alt="" width="30" height="30">
+                    <!-- Displays the Technology Stack text -->
+                    <span>Technology Stack</span>
+                </a>
+            </li>
+
+            <!-- Links to the My Work section -->
+            <li>
+                <a href="#portfolio">
+                    <!-- Displays the My Work icon -->
+                    <img src="images/icon-clients.svg" alt="" width="30" height="30">
+                    <!-- Displays the My Work text -->
+                    <span>My Work</span>
+                </a>
+            </li>
+
+            <!-- Links to the Contact section -->
+            <li>
+                <a href="#contact">
+                    <!-- Displays the Contact icon -->
+                    <img src="images/icon-contact.svg" alt="" width="30" height="30">
+                    <!-- Displays the Contact text -->
+                    <span>Contact</span>
+                </a>
+            </li>
+
+        </ul> <!-- Ends the list of navigation links -->
+
+    </nav> <!-- Ends the navigation menu -->
+
+
+
+
+    <!-- Starts the main content area of the resume -->
+    <main>
+
+
+        <!-- Starts the About Me section -->
+        <section id="about">
+
+            <!-- Displays my main page heading -->
+            <h1>Rachel Howard</h1>
+
+            <br>
+
+
+            <!-- Displays my profile photo -->
+            <img src="images/profile.jpg" alt="Profile photo of Rachel Howard" width="200">
+
+
+            <!-- Displays the About Me heading -->
+            <h2>About Me</h2>
+
+            <!-- Holds my professional introduction -->
+            <p>I'm a web design and development student at Utah Valley University with a passion for user experience.
+                I love figuring out why people get stuck on a website or app and finding simple, thoughtful ways to fix
+                it. My work combines user research, wireframing, and prototyping, so I can take an idea from a rough
+                sketch all the way to a polished, user-tested design. I believe good design should feel
+                effortless to the people using it.</p>
+
+            <br>
+
+
+            <!-- Displays my career goals -->
+            <h3>Career Goals</h3>
+
+            <!-- Describes my professional goals -->
+            <p>My goal is to join a company as a UX designer where I can help make digital products easier, clearer,
+                and more enjoyable to use. I want to work closely with users and cross-functional teams, turning research
+                and feedback into designs that solve real problems. Over time, I hope to grow into a role where I lead
+                user-centered projects and advocate for accessibility and inclusive design, so that every product I
+                touch works well for everyone.</p>
+
+            <br>
+
+
+            <!-- Displays the address heading -->
+            <h3>Address</h3>
+
+            <!-- Holds my location information -->
+            <p>Orem, Utah</p>
+
+
+            <!-- Displays the email heading -->
+            <h3>Email:</h3>
+
+            <!-- Holds my email address -->
+            <p>11010609@uvu.edu</p>
+
+        </section> <!-- Ends the About Me section -->
+
+
+
+
+        <!-- Starts the Education section -->
+        <section id="education">
+
+            <!-- Displays the Education heading -->
+            <h2>Education</h2>
+
+            <br>
+
+            <!-- Displays the education image -->
+            <!-- Education image will be added later -->
+
+
+            <!-- Holds the first education entry -->
+            <div class="education-entry">
+
+                <!-- Displays the school name -->
+                <h3>Utah Valley University (UVU)</h3>
+
+                <!-- Displays the degree -->
+                <p>Bachelor of Science in Web Design and Development</p>
+
+                <!-- Displays the emphasis -->
+                <p>Emphasis: Interaction and User Experience Design</p>
+
+                <!-- Displays the expected graduation date -->
+                <p>Expected Graduation: 2028</p>
+
+                <br>
+
+            </div>
+
+            <!-- Holds the second education entry -->
+            <div class="education-entry">
+
+                <!-- Displays the school name -->
+                <h3>Orem High School</h3>
+
+                <!-- Displays the field of study -->
+                <p>General Studies</p>
+
+                <!-- Displays the graduation year -->
+                <p>Graduated: 2023</p>
+
+            </div>
+
+
+
+        </section> <!-- Ends the Education section -->
+
+
+
+        <!-- Starts the Work Experience section -->
+        <section id="work">
+
+            <!-- Displays the Work Experience heading -->
+            <h2>Work Experience</h2>
+
+            <br>
+
+
+            <!-- Holds the first work experience -->
+            <div class="work-entry">
+
+                <!-- Displays the company and location -->
+                <h3>Utah Valley University – Digital Media Department - Orem, UT</h3>
+
+                <!-- Displays the employment dates -->
+                <p>Aug 2026 - Present</p>
+
+                <!-- Displays the job title -->
+                <p><strong>UX Lab Assistant</strong></p>
+
+                <!-- Describes the job responsibilities -->
+                <p>Support the setup and implementation of new eye-tracking software and equipment for UX research and
+                    testing. Assist students with accessing and using eye-tracking equipment for coursework and research
+                    projects.</p>
+
+            </div>
+
+            <!-- Holds the second work experience -->
+            <div class="work-entry">
+
+                <br>
+
+                <!-- Displays the company and location -->
+                <h3>Utah Valley University – e2i Education 2 Impact - Orem, UT</h3>
+
+                <!-- Displays the employment dates -->
+                <p>Jul 2026 - Present</p>
+
+                <!-- Displays the job title -->
+                <p><strong>UX/UI Designer</strong></p>
+
+                <!-- Describes the job responsibilities -->
+                <p>Conduct UX research and audits to improve usability, accessibility, and student journeys. Apply
+                    user-centered design to improve UVU's Tech College Transfer and Prison Education initiatives.</p>
+
+            </div>
+
+            <!-- Holds the third work experience -->
+            <div class="work-entry">
+
+                <br>
+
+                <!-- Displays the company and location -->
+                <h3>Clawsbyrach Inc. (Professional Nail Studio) - Orem, UT</h3>
+
+                <!-- Displays the employment dates -->
+                <p>Dec 2025 - Present</p>
+
+                <!-- Displays the job title -->
+                <p><strong>Founder</strong></p>
+
+                <!-- Describes the job responsibilities -->
+                <p>Redesigned the client booking flow based on pain points from client conversations, cutting
+                    scheduling friction by 50%. Built a user-led content strategy and shipped short-form video campaigns
+                    end-to-end, driving 50% month-over-month client growth. Conducted client discovery interviews to turn
+                    preferences into design requirements, reducing day-of misalignment.</p>
+
+            </div>
+
+
+        </section> <!-- Ends the Work Experience section -->
+
+
+
+
+        <!-- Starts the Technology Stack section -->
+        <section id="technology">
+
+            <!-- Displays the Technology Stack heading -->
+            <h2>Technology Stack</h2>
+
+            <br>
+
+            <!-- Holds all the technology cards -->
+            <div class="technology-grid">
+
+                <!-- Holds the Figma card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>Figma</h3>
+
+                    <!-- Displays the Figma logo -->
+                    <img src="images/figma.svg" alt="Figma logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Creating wireframes, interactive prototypes, and user-friendly interface designs.</p>
+                </div>
+
+                <!-- Holds the Adobe Photoshop card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>Adobe Photoshop</h3>
+
+                    <!-- Displays the Adobe Photoshop logo -->
+                    <img src="images/photoshop.svg" alt="Adobe Photoshop logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Editing and combining images to create graphics and visual assets for digital designs.</p>
+                </div>
+
+                <!-- Holds the Adobe InDesign card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>Adobe InDesign</h3>
+
+                    <!-- Displays the Adobe InDesign logo -->
+                    <img src="images/indesign.svg" alt="Adobe InDesign logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Designing layouts and visual documents that present information clearly to readers.</p>
+                </div>
+
+                <!-- Holds the Adobe Premiere Pro card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>Adobe Premiere Pro</h3>
+
+                    <!-- Displays the Adobe Premiere Pro logo -->
+                    <img src="images/premiere.svg" alt="Adobe Premiere Pro logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Editing short-form videos and content for social media and marketing campaigns.</p>
+                </div>
+
+                <!-- Holds the Visual Studio Code card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>Visual Studio Code</h3>
+
+                    <!-- Displays the Visual Studio Code logo -->
+                    <img src="images/vscode.svg" alt="Visual Studio Code logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Building and editing this resume website with HTML and CSS.</p>
+                </div>
+
+                <!-- Holds the GitHub card -->
+                <div class="technology-card">
+                    <!-- Displays the technology name -->
+                    <h3>GitHub</h3>
+
+                    <!-- Displays the GitHub logo -->
+                    <img src="images/github.svg" alt="GitHub logo" width="80" height="80">
+
+                    <!-- Describes the technology -->
+                    <p>Storing, sharing, and publishing my class projects and this resume website.</p>
+                </div>
+
+            </div> <!-- Ends the technology cards -->
+
+        </section> <!-- Ends the Technology Stack section -->
+
+
+
+
+        <!-- Starts the My Work section -->
+        <section id="portfolio">
+
+            <!-- Displays the My Work heading -->
+            <h2>My Work</h2>
+
+
+            <!-- Introduces the school projects -->
+            <p>A look at UX projects I've worked on for real clients, where I used research and testing to turn confusing
+                experiences into clear, easy-to-use designs.</p>
+
+            <br>
+
+            <!-- Holds all the project cards -->
+            <div class="clients-grid">
+                <!-- Holds the first project card -->
+                <div class="client-card">
+
+                    <!-- Displays the project name -->
+                    <h3>Tech College Transfer Redesign</h3>
+
+                    <!-- Displays the Tech College Transfer project screenshot -->
+                    <img src="images/tech-college-transfer.png"
+                        alt="Redesigned UVU Tech College Transfer page shown on a laptop" width="300">
+
+                    <!-- Describes the project -->
+                    <p>A redesign of UVU's Tech College Transfer page for the e2i Education 2 Impact team, helping
+                        technical college students see which credits and degrees apply to them. I audited the site,
+                        interviewed 8 potential students, and created a sitemap, wireframes, and a guided "Find your
+                        transfer pathway" tool. The design was presented to UVU stakeholders and is now in
+                        development.</p>
+
+                    <!-- Opens the Tech College Transfer Figma prototype in a new tab -->
+                    <a href="https://www.figma.com/proto/cu03gjRCcZQtj1wCcxUTBw/Tech-College-Transfer-Surface-Comps?node-id=1-121&amp;p=f&amp;viewport=216%2C133%2C0.06&amp;t=DOBVfZq6VeVwebca-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A121&amp;page-id=0%3A1"
+                        target="_blank" rel="noopener noreferrer">View Prototype</a>
+
+                </div>
+
+
+                <!-- Holds the second project card -->
+                <div class="client-card">
+
+                    <!-- Displays the project name -->
+                    <h3>Club Ability Website Redesign</h3>
+
+                    <!-- Displays the Club Ability project screenshot -->
+                    <img src="images/club-ability.png" alt="Redesigned Club Ability homepage shown on a phone"
+                        width="150">
+
+                    <!-- Describes the project -->
+                    <p>A redesign of the website for Club Ability, a bilingual nonprofit that teaches technology to
+                        families of all ages. I interviewed the founder and 6 potential users, ran eye-tracking tests,
+                        and reorganized the site around three clear paths: About Us, Programs, and Get Involved. The
+                        project ended with research-backed design recommendations presented to the founder.</p>
+
+                    <!-- Opens the Club Ability case study on my portfolio in a new tab -->
+                    <a href="https://howardrachelann.github.io/rachelhoward.github.io/club-ability.html"
+                        target="_blank" rel="noopener noreferrer">Read Case Study</a>
+
+                </div>
+
+            </div> <!-- Ends the project cards -->
+
+        </section> <!-- Ends the My Work section -->
+
+
+
+
+        <!-- Starts the Contact section -->
+        <section id="contact">
+
+            <!-- Displays the Contact heading -->
+            <h2>Contact</h2>
+
+            <!-- Introduces the contact form -->
+            <p>Fill out the form below to get in touch with me.</p>
+
+            <!-- Holds the contact form -->
+            <form>
+
+                <!-- Labels the name field -->
+                <label for="name">Name*</label>
+
+                <!-- Lets visitors enter their name -->
+                <input type="text" id="name" name="name" required>
+
+                <!-- Labels the email field -->
+                <label for="email">Email*</label>
+
+                <!-- Lets visitors enter their email address -->
+                <input type="email" id="email" name="email" required>
+
+                <!-- Labels the message field -->
+                <label for="message">Message</label>
+
+                <!-- Lets visitors write a message -->
+                <textarea id="message" name="message" rows="5"></textarea>
+
+                <!-- Creates the Send Message button -->
+                <button type="submit">Send Message</button>
+
+            </form> <!-- Ends the contact form -->
+
+            <br>
+
+            <!-- Displays the email heading -->
+            <h3>Email</h3>
+
+
+            <!-- Displays my email address as a clickable link -->
+            <p><a href="mailto:11010609@uvu.edu">11010609@uvu.edu</a></p>
+
+
+        </section> <!-- Ends the Contact section -->
+
+
+        <!-- Ends the main content area of the resume -->
+    </main>
+
+
+
+
+
+    <!-- Starts the footer at the bottom of the page -->
+    <footer>
+        <!-- Holds the social media links -->
+        <section class="social">
+
+            <!-- Links to GitHub -->
+            <a href="https://github.com/howardrachelann" target="_blank"><img src="images/icon-github.svg"
+                    alt="GitHub Icon" width="16" height="16"></a>
+
+            <!-- Links to LinkedIn -->
+            <a href="https://www.linkedin.com/in/rachelhowardd" target="_blank"><img
+                    src="images/icon-linkedin.svg" alt="LinkedIn Icon" width="16" height="16"></a>
+
+            <!-- Links to YouTube -->
+            <a href="https://www.youtube.com" target="_blank"><img src="images/icon-youtube.svg" alt="Youtube Icon"
+                    width="16" height="16"></a>
+
+            <!-- Links to Facebook -->
+            <a href="https://facebook.com" target="_blank"><img src="images/icon-facebook.svg" alt="Facebook Icon"
+                    width="16" height="16"></a>
+        </section> <!-- Ends the social media links -->
+
+        <!-- Shows the current year, your name, and course name -->
+        <p>&copy; <span id="currentyear"></span> &bull; Rachel Howard &bull; DWDD1720</p>
+
+    </footer><!-- Ends the footer -->
+</body> <!-- Ends everything shown on the page -->
+
+</html> <!-- Ends the entire HTML document -->
